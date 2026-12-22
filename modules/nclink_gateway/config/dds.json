@@ -1,0 +1,73 @@
+{
+  "applicationName": "/HuaweiMDC/Common/Common/planning_base_copyCompositionSwComponentType4/planning_base_copyProcess4",
+  "services": [
+    {
+      "service": "/HuaweiMDC/FunctionalSoftware/Object2dArrayServiceInterface/Object2dArrayIntf",
+      "serviceId": 3841,
+      "events": [
+        {
+          "event": "Object2dArray",
+          "id": 276,
+          "isDpRawData": false,
+          "dataType": "/HuaweiMDC/FunctionalSoftware/Object2dArrayMsgDataType/Object2dArray",
+          "topicName": "Object2dArrayDdsEvent"
+        }
+      ],
+      "fields": [],
+      "methods": [],
+      "instances": [
+        {
+          "shortName": "/HuaweiMDC/instance_manifests/requiredInstances/RPortPrototype3_DdsRequiredServiceInstance1",
+          "instance": "20000",
+          "vlan": "Host0DpEthernetCommConnector",
+          "domainId": 30,
+          "network": "192.168.10.6",
+          "isClient": true,
+          "qosProfile": "default_qos.xml",
+          "events": [
+            {
+              "id": 276,
+              "dataIds": []
+            }
+          ],
+          "fields": [],
+          "methods": []
+        }
+      ]
+    },
+    {
+      "service": "/HuaweiMDC/interface_manifests/interfaces/PlanningResultIntf_copy",
+      "serviceId": 1,
+      "events": [
+        {
+          "event": "PlanningResult",
+          "id": 22379,
+          "isDpRawData": false,
+          "dataType": "/HuaweiMDC/FunctionalSoftware/PlanningResultMsgDataType/PlanningResultForControl",
+          "topicName": "TopicOfPlanningResult"
+        }
+      ],
+      "fields": [],
+      "methods": [],
+      "instances": [
+        {
+          "shortName": "/huawei/ap_cm_someip_event_to_mcu/Service/PlanningResultIntf_copyRequiredDdsServiceInstance",
+          "instance": "20002",
+          "vlan": "Host0DpEthernetCommConnector",
+          "domainId": 30,
+          "network": "192.168.10.6",
+          "isClient": true,
+          "qosProfile": "customized_qos.xml",
+          "events": [
+            {
+              "id": 22379,
+              "dataIds": []
+            }
+          ],
+          "fields": [],
+          "methods": []
+        }
+      ]
+    }
+  ]
+}

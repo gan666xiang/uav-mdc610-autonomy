@@ -1,0 +1,38 @@
+{
+  "instanceSpecifiers": [
+    {
+      "instanceSpecifier": "someip_event_soc_to_mcu_exe/someip_event_soc_to_mcu/SocToMcuPPort",
+      "service": "/huawei/ap_cm_event_to_mcu/service_interface/SocToMcu",
+      "instanceIdentifiers": [
+        {
+          "protocol": "SOMEIP",
+          "instanceIdentifier": "2",
+          "shortName": "/huawei/ap_cm_someip_event_to_mcu/Service/SocToMcuProvidedSomeipServiceInstance"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "someip_event_soc_from_mcu_exe/someip_event_soc_from_mcu/SocFromMcuRPort",
+      "service": "/huawei/ap_cm_event_to_mcu/service_interface/SocFromMcu",
+      "instanceIdentifiers": [
+        {
+          "protocol": "SOMEIP",
+          "instanceIdentifier": "2",
+          "shortName": "/huawei/ap_cm_someip_event_to_mcu/Service/SocFromMcuRequiredSomeipServiceInstance"
+        }
+      ]
+    },
+    {
+      "instanceSpecifier": "planning_base_copy/planning_base_copy/PlanningResultIntf_copyPPort",
+      "service": "/HuaweiMDC/interface_manifests/interfaces/PlanningResultIntf_copy",
+      "instanceIdentifiers": [
+        {
+          "protocol": "DDS",
+          "instanceIdentifier": "20002",
+          "shortName": "/huawei/ap_cm_someip_event_to_mcu/Service/PlanningResultIntf_copyRequiredDdsServiceInstance",
+          "domainId": "30"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "logging": {
+    "level": "info",
+    "console": "true",
+    "syslog": {
+      "enable": "false"
+    }
+  },
+  "routing": "someipd",
+  "services": [
+    {
+      "service": "1795",
+      "instance": "2",
+      "is_signal": "false",
+      "initial_delay_min": "10",
+      "initial_delay_max": "100",
+      "repetitions_base_delay": "200",
+      "repetitions_max": "3",
+      "cyclic_offer_delay": "2000",
+      "ttl": "10",
+      "request_response_delay_min": "1500",
+      "request_response_delay_max": "1500",
+      "unreliable": "35002",
+      "events": [
+        {
+          "event": "32769",
+          "is_signal": "false",
+          "is_field": "false",
+          "is_reliable": "false"
+        }
+      ],
+      "eventgroups": [
+        {
+          "eventgroup": "1"
+        }
+      ]
+    }
+  ],
+  "clients": [
+    {
+      "service": "1793",
+      "instance": "2",
+      "is_signal": "false",
+      "initial_delay_min": "10",
+      "initial_delay_max": "100",
+      "repetitions_base_delay": "200",
+      "repetitions_max": "3",
+      "ttl": "10",
+      "unreliable": [
+        "51797"
+      ],
+      "events": [
+        {
+          "event": "32769",
+          "is_signal": "false"
+        }
+      ],
+      "eventgroups": [
+        {
+          "eventgroup": "1"
+        }
+      ]
+    }
+  ]
+}
